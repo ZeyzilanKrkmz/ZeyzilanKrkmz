@@ -79,16 +79,3 @@ Balıkesir Üniversitesi'nde Bilgisayar Mühendisliği 4. sınıf öğrencisiyim
 
 ### 🌍 English Summary
 I am a 3rd-year Computer Engineering student focusing on **Backend Development** and **AI Integrations**. I specialize in building robust APIs with **FastAPI**, managing databases with **PostgreSQL/Alembic**, and optimizing computer vision models for **Edge AI**. Experienced in **web scraping** and **containerization** (Docker).
-
----
-
-| NO. | PROJECT | ARCHITECTURE / SCOPE | LINK |
-| :--- | :--- | :--- | :--- |
-| 001 | **LogisticWebsite** | FastAPI · React · RAG / FAISS · Docker Compose | [ INSPECT ↗ ](https://github.com/ZeyzilanKrkmz/LogisticWebsite) |
-| 002 | **EdTechHckthn** | React / TypeScript · FastAPI · PostgreSQL · yerel LLM | [ INSPECT ↗ ](https://github.com/ZeyzilanKrkmz/EdTechHckthn) |
-| 003 | **MLDonemOdevi** | scikit-learn · sınıflandırma / regresyon / kümeleme | [ INSPECT ↗ ](https://github.com/ZeyzilanKrkmz/MLDonemOdevi) |
-
-### 04 / CONTACT // TERMINAL
-
-| `> CONNECT` &nbsp; [GITHUB](https://github.com/ZeyzilanKrkmz) &nbsp; / &nbsp; [LINKEDIN](https://www.linkedin.com/in/zeynep-zilan-korkmaz-6621a62a4/) &nbsp; / &nbsp; `SYS.ONLINE` |
-| :--- |
